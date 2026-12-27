@@ -66,7 +66,9 @@ images/                           Photo, dashboard and diagrams
 ## Paper
 
 This project led to a paper at the 4th IEEE TEMSMET conference (NIT Delhi, October 2025):
-[IoT-Based Portable Health Monitoring System Using ESP32 without Firebase Integration](https://ieeexplore.ieee.org/abstract/document/11467318), DOI 10.1109/TEMSMET65536.2025.11467318
+[IoT-Based Portable Health Monitoring System Using ESP32 with Firebase Integration](https://ieeexplore.ieee.org/abstract/document/11467318), DOI 10.1109/TEMSMET65536.2025.11467318
+
+The title above is the one printed in the paper. The IEEE Xplore web page lists it as "without Firebase Integration".
 
 ## Author
 
